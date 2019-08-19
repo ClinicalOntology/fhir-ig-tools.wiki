@@ -1,5 +1,5 @@
 # IG Publisher
 * [[Overview|overview]]
-* Modules
-* Configuration
-* Directory Structure
+* [[Modules|modules]]
+* [[Configuration|configuration]]
+* [[Directory Structure|folders]]
